@@ -1,0 +1,16 @@
+{
+  "photographers": [
+    {
+      "name": "Rajnikanth food caterers",
+      "phone": "+91 9449283249",
+      "location": "RR Nagar"
+    }
+  ],
+  "decorators": [
+    {
+      "name": "Dream Decor",
+      "phone": "+91 9449283249",
+      "location": "Vijayanagar"
+    }
+  ]
+}
